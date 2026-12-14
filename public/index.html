@@ -3,60 +3,53 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Pollos El Solar · Sabroso hasta los huesos · Santa Cruz desde 1983</title>
-  <meta name="description" content="Pollo a la broasted en Santa Cruz de la Sierra desde 1983. 43 años con el mismo sabor. Pedí en línea, por WhatsApp o visitanos en Av. Cañoto.">
+  <title>Pollos El Solar · Sabroso hasta los huesos · 14 sucursales en Santa Cruz</title>
+  <meta name="description" content="Pollo a la broasted en Santa Cruz de la Sierra desde 1983. Pedí online en 60 segundos y te lo prepara la sucursal más cercana. 14 sucursales, el mismo sabor.">
   <meta name="theme-color" content="#FFC400">
   <link rel="icon" type="image/png" href="/favicon.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Pollos El Solar · Sabroso hasta los huesos">
-  <meta property="og:description" content="El mejor pollo broasted de Santa Cruz desde 1983. Pedí ahora.">
-  <meta property="og:image" content="/img/og-src.jpg">
+  <meta property="og:description" content="El pollo broasted de Santa Cruz desde 1983. Pedí online, te lo prepara la sucursal más cercana.">
+  <meta property="og:image" content="/img/hq/mesa-solar.webp">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" crossorigin>
   <link rel="stylesheet" href="/styles.css">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Restaurant",
-    "name": "Pollos El Solar",
-    "slogan": "Sabroso hasta los huesos",
-    "foundingDate": "1983",
-    "servesCuisine": ["Pollo broasted", "Comida rápida"],
-    "priceRange": "Bs 18 – Bs 122",
-    "telephone": "+591 75777707",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Av. Cañoto 657-629",
-      "addressLocality": "Santa Cruz de la Sierra",
-      "addressCountry": "BO"
-    },
-    "openingHours": "Mo-Su 11:00-22:30",
-    "hasMenu": "https://polloelsolar.ola.click/products",
-    "sameAs": ["https://www.instagram.com/polloelsolar", "https://www.tiktok.com/@papasolar", "https://www.facebook.com/polloelsolar"]
-  }
-  </script>
+  <link rel="preload" as="image" href="/img/cut/chicharron-peque.webp">
+  <script>document.documentElement.classList.add("js");</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Pollos El Solar","slogan":"Sabroso hasta los huesos","foundingDate":"1983","servesCuisine":["Pollo broasted","Comida rápida"],"priceRange":"Bs 10 – Bs 112","telephone":"+591 75777707","image":"/img/hq/mesa-solar.webp","address":{"@type":"PostalAddress","streetAddress":"Av. Cañoto 581","addressLocality":"Santa Cruz de la Sierra","addressCountry":"BO"},"openingHours":"Mo-Su 11:00-23:00","acceptsReservations":false,"sameAs":["https://www.instagram.com/polloelsolar","https://www.tiktok.com/@papasolar","https://www.facebook.com/polloelsolar"],"department":[{"@type":"Restaurant","name":"Pollo El Solar · Cañoto Central","address":{"@type":"PostalAddress","streetAddress":"Av. Cañoto 581 · Centro","addressLocality":"Santa Cruz de la Sierra","addressCountry":"BO"},"geo":{"@type":"GeoCoordinates","latitude":-17.7858846,"longitude":-63.18852322}},{"@type":"Restaurant","name":"Pollo El Solar · Km 6","address":{"@type":"PostalAddress","streetAddress":"Doble vía La Guardia, km 6","addressLocality":"Santa Cruz de la Sierra","addressCountry":"BO"},"geo":{"@type":"GeoCoordinates","latitude":-17.82801742,"longitude":-63.22696493}},{"@type":"Restaurant","name":"Pollo El Solar · Autopía","address":{"@type":"PostalAddress","streetAddress":"Zona Autopía","addressLocality":"Santa Cruz de la Sierra","addressCountry":"BO"},"geo":{"@type":"GeoCoordinates","latitude":-17.75993864,"longitude":-63.17467647}},{"@type":"Restaurant","name":"Pollo El Solar · Isuto","address":{"@type":"PostalAddress","streetAddress":"Zona Isuto","addressLocality":"Santa Cruz de la Sierra","addressCountry":"BO"},"geo":{"@type":"GeoCoordinates","latitude":-17.75456562,"longitude":-63.19003958}},{"@type":"Restaurant","name":"Pollo El Solar · Mega Center","address":{"@type":"PostalAddress","streetAddress":"Patio de comidas Mega Center","addressLocality":"Santa Cruz de la Sierra","addressCountry":"BO"},"geo":{"@type":"GeoCoordinates","latitude":-17.79844848,"longitude":-63.17967418}},{"@type":"Restaurant","name":"Pollo El Solar · Solar Norte","address":{"@type":"PostalAddress","streetAddress":"Zona Norte","addressLocality":"Santa Cruz de la Sierra","addressCountry":"BO"},"geo":{"@type":"GeoCoordinates","latitude":-17.72128076,"longitude":-63.16360904}},{"@type":"Restaurant","name":"Pollo El Solar · Villa 1ro de Mayo","address":{"@type":"PostalAddress","streetAddress":"Villa 1ro de Mayo","addressLocality":"Santa Cruz de la Sierra","addressCountry":"BO"},"geo":{"@type":"GeoCoordinates","latitude":-17.79796268,"longitude":-63.1342715}},{"@type":"Restaurant","name":"Pollo El Solar · Santos Dumont","address":{"@type":"PostalAddress","streetAddress":"Av. Santos Dumont","addressLocality":"Santa Cruz de la Sierra","addressCountry":"BO"},"geo":{"@type":"GeoCoordinates","latitude":-17.81798848,"longitude":-63.18329803}},{"@type":"Restaurant","name":"Pollo El Solar · Pampa de la Isla","address":{"@type":"PostalAddress","streetAddress":"Pampa de la Isla","addressLocality":"Santa Cruz de la Sierra","addressCountry":"BO"},"geo":{"@type":"GeoCoordinates","latitude":-17.76808821,"longitude":-63.11347755}},{"@type":"Restaurant","name":"Pollo El Solar · Cambódromo","address":{"@type":"PostalAddress","streetAddress":"Zona Cambódromo","addressLocality":"Santa Cruz de la Sierra","addressCountry":"BO"},"geo":{"@type":"GeoCoordinates","latitude":-17.74249178,"longitude":-63.14408395}},{"@type":"Restaurant","name":"Pollo El Solar · Virgen de Cotoca","address":{"@type":"PostalAddress","streetAddress":"Av. Virgen de Cotoca","addressLocality":"Santa Cruz de la Sierra","addressCountry":"BO"},"geo":{"@type":"GeoCoordinates","latitude":-17.78148554,"longitude":-63.1531383}},{"@type":"Restaurant","name":"Pollo El Solar · Plan 3000","address":{"@type":"PostalAddress","streetAddress":"Plan 3000","addressLocality":"Santa Cruz de la Sierra","addressCountry":"BO"},"geo":{"@type":"GeoCoordinates","latitude":-17.82406498,"longitude":-63.14307901}},{"@type":"Restaurant","name":"Pollo El Solar · Ventura","address":{"@type":"PostalAddress","streetAddress":"Ventura Mall","addressLocality":"Santa Cruz de la Sierra","addressCountry":"BO"},"geo":{"@type":"GeoCoordinates","latitude":-17.754025,"longitude":-63.19938931}},{"@type":"Restaurant","name":"Pollo El Solar · Indana","address":{"@type":"PostalAddress","streetAddress":"Zona Indana","addressLocality":"Santa Cruz de la Sierra","addressCountry":"BO"},"geo":{"@type":"GeoCoordinates","latitude":-17.79324028,"longitude":-63.2054719}}]}</script>
 </head>
-<body>
+<body class="is-loading">
   <a class="skip" href="#menu">Saltar al menú</a>
+
+  <!-- ============ PRELOADER ============ -->
+  <div class="preloader" aria-hidden="true">
+    <div class="preloader__sun"><img src="/img/logo.webp" alt="" width="313" height="259"></div>
+    <p class="preloader__word"><span>Sabroso</span> <span>hasta</span> <span>los</span> <span>huesos</span></p>
+  </div>
 
   <!-- ============ NAV ============ -->
   <header class="nav" id="top">
     <a class="nav__brand" href="#top" aria-label="Pollos El Solar, inicio">
-      <img src="/img/logo.webp" alt="" width="56" height="56">
+      <img src="/img/logo.webp" alt="" width="56" height="46">
       <span>El Solar</span>
     </a>
     <nav class="nav__links" aria-label="Principal">
       <a href="#combos">Combos</a>
       <a href="#menu">Menú</a>
+      <a href="#sucursales">Sucursales</a>
       <a href="#historia">Historia</a>
-      <a href="#visitanos">Visitanos</a>
     </nav>
     <div class="nav__cta">
       <span class="status" data-status><i></i><b>Abierto</b></span>
-      <a class="btn btn--red btn--sm" href="https://polloelsolar.ola.click/products" target="_blank" rel="noopener">Pedí ahora</a>
+      <button class="cart-btn" type="button" data-open-funnel="cart" aria-label="Ver mi pedido">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+        <span class="cart-count" data-cart-count>0</span>
+      </button>
+      <button class="btn btn--red btn--sm magnetic" type="button" data-open-funnel>Pedí ahora</button>
     </div>
   </header>
 
@@ -65,43 +58,52 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero__rays" aria-hidden="true"></div>
       <div class="hero__grain" aria-hidden="true"></div>
+      <canvas class="hero__sparks" aria-hidden="true"></canvas>
 
       <div class="hero__inner">
         <div class="hero__copy">
-          <p class="eyebrow eyebrow--dark">Pollo a la broasted · Santa Cruz · Desde 1983</p>
+          <p class="eyebrow eyebrow--dark">Pollo a la broasted · 14 sucursales · Desde 1983</p>
           <h1 class="hero__title" id="hero-title">
             <span class="line"><span class="word">Sabroso</span></span>
             <span class="line line--mid"><span class="word word--outline">hasta</span> <span class="word">los</span></span>
             <span class="line"><span class="word word--red">huesos</span></span>
           </h1>
-          <p class="hero__lede">Papá Solar lleva <strong>43 años</strong> friendo el mismo pollo crocante, jugoso y dorado. La receta no cambió. Tu antojo tampoco.</p>
+          <p class="hero__lede">Papá Solar lleva <strong>43 años</strong> friendo el mismo pollo crocante, jugoso y dorado. Pedí en 60 segundos y lo prepara <strong>la sucursal más cerca tuyo</strong>.</p>
           <div class="hero__actions">
-            <a class="btn btn--red btn--lg" href="https://polloelsolar.ola.click/products" target="_blank" rel="noopener">
-              Pedí en línea
+            <button class="btn btn--red btn--lg magnetic" type="button" data-open-funnel>
+              Armá tu pedido
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </a>
-            <a class="btn btn--ghost btn--lg" href="https://wa.me/59175777707?text=Hola%20El%20Solar%2C%20quiero%20hacer%20un%20pedido%20%F0%9F%8D%97" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" aria-hidden="true" class="wa"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
-              757-77707
-            </a>
+            </button>
+            <button class="btn btn--ghost btn--lg magnetic" type="button" data-open-chat>
+              <span class="sol-dot" aria-hidden="true"></span>
+              Preguntale a Sol
+            </button>
           </div>
+          <ul class="hero__proof">
+            <li><strong>14</strong> sucursales</li>
+            <li><strong>17K+</strong> fans</li>
+            <li><strong>Sin</strong> comisiones de apps</li>
+          </ul>
         </div>
 
         <div class="hero__stage" aria-hidden="true">
-          <div class="sun"></div>
-          <img class="hero__side hero__side--fries" src="/img/cut/papas.webp" alt="" width="156" height="63">
-          <img class="hero__side hero__side--platano" src="/img/cut/platano.webp" alt="" width="132" height="88">
-          <img class="hero__food" src="/img/cut/chicharron-peque.webp" alt="" width="732" height="532" fetchpriority="high">
-          <div class="sticker sticker--price">
+          <div class="sun" data-depth="0.15"></div>
+          <img class="hero__side hero__side--fries" data-depth="0.6" src="/img/cut/papas.webp" alt="" width="156" height="63">
+          <img class="hero__side hero__side--platano" data-depth="0.5" src="/img/cut/platano.webp" alt="" width="132" height="88">
+          <div class="hero__food-wrap" data-depth="0.3">
+            <img class="hero__food" src="/img/cut/chicharron-peque.webp" alt="" width="732" height="532" fetchpriority="high">
+          </div>
+          <div class="sticker sticker--price" data-depth="0.8">
             <small>Desde</small>
             <strong>Bs 18</strong>
           </div>
-          <div class="sticker sticker--years">
+          <div class="sticker sticker--years" data-depth="0.7">
             <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><text><textPath href="#circ">MISMO SABOR · DESDE 1983 · MISMO SABOR · DESDE 1983 ·</textPath></text></svg>
             <span>43<br><em>años</em></span>
           </div>
         </div>
       </div>
+      <a class="hero__scroll" href="#plato" aria-label="Bajar"><span></span></a>
     </section>
 
     <!-- ============ MARQUEE ============ -->
@@ -112,62 +114,41 @@
       </div>
     </div>
 
+    <!-- ============ EL PLATO SOLAR (scroll-built) ============ -->
+    <section class="plato" id="plato" aria-labelledby="plato-title">
+      <div class="plato__pin">
+        <p class="plato__bg" aria-hidden="true">El plato Solar</p>
+        <div class="plato__head">
+          <p class="eyebrow">Nuestra firma</p>
+          <h2 id="plato-title" class="display">El plato <span class="text-red">Solar</span></h2>
+          <p class="plato__sub">Cuatro cosas. Cuarenta y tres años. Cero atajos.</p>
+        </div>
+        <div class="plato__stage">
+          <div class="plato__ring" aria-hidden="true"></div>
+          <img class="plato__img" src="/img/hq/plato.webp" alt="Plato El Solar: pollo broasted, papas fritas, arroz tostado y plátano frito" width="897" height="900" loading="lazy">
+          <div class="plato__label plato__label--1"><b>01</b><strong>Pollo broasted</strong><span>Crocante por fuera, jugoso hasta el hueso.</span></div>
+          <div class="plato__label plato__label--2"><b>02</b><strong>Papas fritas</strong><span>Doradas, recién salidas.</span></div>
+          <div class="plato__label plato__label--3"><b>03</b><strong>Arroz tostado</strong><span>Nuestra receta única desde el 83.</span></div>
+          <div class="plato__label plato__label--4"><b>04</b><strong>Plátano frito</strong><span>El toque cruceño.</span></div>
+        </div>
+      </div>
+    </section>
+
     <!-- ============ STATS ============ -->
     <section class="stats" aria-label="El Solar en números">
       <div class="stat reveal"><strong data-count="43">43</strong><span>años con la<br>misma receta</span></div>
+      <div class="stat reveal"><strong data-count="14">14</strong><span>sucursales en<br>Santa Cruz</span></div>
       <div class="stat reveal"><strong data-count="17" data-suffix="K+">17K+</strong><span>fans en<br>Instagram</span></div>
-      <div class="stat reveal"><strong>7/7</strong><span>abiertos todos los días<br>11:00 – 22:30</span></div>
-      <div class="stat reveal"><strong>Bs 18</strong><span>tu antojo<br>empieza acá</span></div>
+      <div class="stat reveal"><strong>60s</strong><span>para pedir<br>desde la web</span></div>
     </section>
 
     <!-- ============ COMBOS ============ -->
     <section class="combos" id="combos" aria-labelledby="combos-title">
       <div class="section-head">
         <p class="eyebrow">Para compartir (o no)</p>
-        <h2 id="combos-title" class="display">Baldes <span class="text-red">&amp;</span> combos</h2>
+        <h2 id="combos-title" class="display" data-split>Baldes <span class="text-red">&amp;</span> combos</h2>
       </div>
-
-      <div class="combos__grid">
-        <article class="combo reveal">
-          <img src="/img/menu/balde-medio-pollo.webp" alt="Balde de medio pollo El Solar con arroz" loading="lazy" width="800" height="800">
-          <div class="combo__body">
-            <span class="tag tag--hot">Promo · antes Bs 74</span>
-            <h3>Balde medio pollo</h3>
-            <p>4 presas: pierna, contra, ala y pecho + papas + arroz.</p>
-            <div class="combo__foot">
-              <span class="price">Bs 64</span>
-              <a class="btn btn--yellow btn--sm" href="https://polloelsolar.ola.click/platos/balde-medio-pollo" target="_blank" rel="noopener">Lo quiero</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="combo reveal">
-          <img src="/img/menu/balde-x2.webp" alt="Dos baldes de medio pollo" loading="lazy" width="800" height="800">
-          <div class="combo__body">
-            <span class="tag tag--hot">Promo · antes Bs 128</span>
-            <h3>Balde medio pollo ×2</h3>
-            <p>8 presas + 2 papas + 2 arroces. Para la familia.</p>
-            <div class="combo__foot">
-              <span class="price">Bs 112</span>
-              <a class="btn btn--yellow btn--sm" href="https://polloelsolar.ola.click/platos/balde-de-medio-pollo-x2" target="_blank" rel="noopener">Lo quiero</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="combo reveal">
-          <img src="/img/menu/super-piernitas.webp" alt="Super Piernitas: 6 piernitas de pollo" loading="lazy" width="800" height="800">
-          <div class="combo__body">
-            <span class="tag tag--hot">Promo · antes Bs 64</span>
-            <h3>Super piernitas</h3>
-            <p>6 piernitas + papas + arroz. En caja con logo.</p>
-            <div class="combo__foot">
-              <span class="price">Bs 48</span>
-              <a class="btn btn--yellow btn--sm" href="https://polloelsolar.ola.click/platos/super-piernitas" target="_blank" rel="noopener">Lo quiero</a>
-            </div>
-          </div>
-        </article>
-
-      </div>
+      <div class="combos__grid" id="combos-grid"></div>
     </section>
 
     <!-- ============ MENU ============ -->
@@ -175,34 +156,72 @@
       <div class="section-head section-head--row">
         <div>
           <p class="eyebrow">La carta completa</p>
-          <h2 id="menu-title" class="display">El menú</h2>
+          <h2 id="menu-title" class="display" data-split>El menú</h2>
         </div>
         <div class="tabs" role="tablist" aria-label="Categorías del menú">
+          <span class="tabs__pill" aria-hidden="true"></span>
           <button role="tab" aria-selected="true" data-tab="platos">Platos</button>
           <button role="tab" aria-selected="false" data-tab="express">Express</button>
-          <button role="tab" aria-selected="false" data-tab="porciones">Extras</button>
+          <button role="tab" aria-selected="false" data-tab="extras">Extras</button>
         </div>
       </div>
-      <p class="menu__note">Todos los platos vienen con papas fritas, arroz tostado y plátano frito.<br>Precios en bolivianos, iguales en local y delivery.</p>
+      <p class="menu__note">Todos los platos vienen con papas fritas, arroz tostado y plátano frito. Tocá <b>+</b> para sumar a tu pedido.</p>
       <div class="menu__grid" id="menu-grid" role="tabpanel" aria-live="polite"></div>
+    </section>
+
+    <!-- ============ HORIZONTAL GALLERY ============ -->
+    <section class="reel" aria-label="Galería El Solar">
+      <div class="reel__track">
+        <div class="reel__intro">
+          <p class="eyebrow eyebrow--yellow">Hecho para compartir</p>
+          <h2 class="display display--light">Así se<br>come en<br><span class="text-yellow">El Solar</span></h2>
+          <p class="reel__hint">Seguí bajando <span aria-hidden="true">→</span></p>
+        </div>
+        <figure class="reel__item reel__item--wide"><div class="reel__img"><img src="/img/hq/mesa-solar.webp" alt="Mesa con pollo, papas, nuggets y salsa de El Solar" loading="lazy" width="1600" height="900"></div><figcaption><b>Crocante.</b></figcaption></figure>
+        <figure class="reel__item reel__item--tall"><div class="reel__img"><img src="/img/hq/presa.webp" alt="Una presa de pollo broasted El Solar sostenida en la mano" loading="lazy" width="1066" height="1600"></div><figcaption><b>Jugoso.</b></figcaption></figure>
+        <figure class="reel__item reel__item--wide"><div class="reel__img"><img src="/img/hq/banquete.webp" alt="Banquete de pollo frito El Solar para compartir" loading="lazy" width="1600" height="900"></div><figcaption><b>Para todos.</b></figcaption></figure>
+        <figure class="reel__item reel__item--tall"><div class="reel__img"><img src="/img/hq/canasta.webp" alt="Canasta de pollo con papas waffle" loading="lazy" width="1057" height="1488"></div><figcaption><b>Dorado.</b></figcaption></figure>
+        <figure class="reel__item reel__item--wide"><div class="reel__img"><img src="/img/hq/bandeja.webp" alt="Bandeja crujiente de El Solar con salsa" loading="lazy" width="1536" height="1024"></div><figcaption><b>Sabroso hasta los huesos.</b></figcaption></figure>
+        <div class="reel__end">
+          <button class="btn btn--yellow btn--lg magnetic" type="button" data-open-funnel>Lo quiero ya</button>
+        </div>
+      </div>
     </section>
 
     <!-- ============ STORY ============ -->
     <section class="story" id="historia" aria-labelledby="story-title">
       <div class="story__rays" aria-hidden="true"></div>
       <div class="story__media reveal">
-        <img src="/img/logo.webp" alt="Logo de Pollos El Solar: un pollito sonriente frente al sol" loading="lazy" width="475" height="475">
+        <img src="/img/logo.webp" alt="Logo de Pollos El Solar: un pollito sonriente frente al sol" loading="lazy" width="313" height="259">
       </div>
       <div class="story__copy">
         <p class="eyebrow eyebrow--yellow">Nuestra historia</p>
-        <h2 id="story-title" class="display display--light">1983.<br><span class="text-yellow">Una receta.</span><br>Cero cambios.</h2>
+        <h2 id="story-title" class="display display--light" data-split>1983.<br><span class="text-yellow">Una receta.</span><br>Cero cambios.</h2>
         <p>Desde 1983, Papá Solar prepara el pollo a la broasted que Santa Cruz conoce de memoria: crocante por fuera, jugoso por dentro y servido con arroz tostado, papas y plátano frito.</p>
-        <p>Cuarenta y tres años después, el sabor sigue siendo el mismo. Lo hacemos igual que el primer día, con el mismo cariño en cada pedido.</p>
+        <p>Hoy somos 14 sucursales en toda la ciudad y el sabor sigue siendo el mismo. Lo hacemos igual que el primer día, con el mismo cariño en cada pedido.</p>
         <ul class="story__facts">
           <li><strong>Broasted</strong><span>La técnica de siempre</span></li>
           <li><strong>Arroz tostado</strong><span>Nuestra receta única</span></li>
-          <li><strong>Delivery</strong><span>Incluso fuera de rango</span></li>
+          <li><strong>14 sucursales</strong><span>Una cerca tuyo</span></li>
         </ul>
+      </div>
+    </section>
+
+    <!-- ============ BRANCHES ============ -->
+    <section class="branches" id="sucursales" aria-labelledby="branches-title">
+      <div class="section-head section-head--row">
+        <div>
+          <p class="eyebrow">Encontrá tu Solar</p>
+          <h2 id="branches-title" class="display" data-split>14 sucursales</h2>
+        </div>
+        <button class="btn btn--dark magnetic" type="button" data-locate>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="10" r="3"/><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/></svg>
+          Usar mi ubicación
+        </button>
+      </div>
+      <div class="branches__wrap">
+        <div class="branches__map" id="map" role="region" aria-label="Mapa de sucursales"></div>
+        <ol class="branches__list" id="branch-list"></ol>
       </div>
     </section>
 
@@ -211,7 +230,7 @@
       <div class="section-head section-head--row">
         <div>
           <p class="eyebrow">@polloelsolar</p>
-          <h2 id="social-title" class="display">Seguí el antojo</h2>
+          <h2 id="social-title" class="display" data-split>Seguí el antojo</h2>
         </div>
         <a class="btn btn--dark" href="https://www.instagram.com/polloelsolar" target="_blank" rel="noopener">Ver Instagram</a>
       </div>
@@ -227,48 +246,157 @@
         <a href="https://www.facebook.com/polloelsolar" target="_blank" rel="noopener">Facebook</a>
       </div>
     </section>
-
-    <!-- ============ VISIT ============ -->
-    <section class="visit" id="visitanos" aria-labelledby="visit-title">
-      <div class="visit__card reveal">
-        <p class="eyebrow">Visitanos</p>
-        <h2 id="visit-title" class="display">Av. Cañoto</h2>
-        <address>Av. Cañoto 657-629<br>Santa Cruz de la Sierra, Bolivia</address>
-        <dl class="hours">
-          <div><dt>Lunes a domingo</dt><dd>11:00 – 22:30</dd></div>
-          <div><dt>Delivery y pedidos</dt><dd><a href="https://wa.me/59175777707" target="_blank" rel="noopener">757-77707</a></dd></div>
-        </dl>
-        <div class="visit__actions">
-          <a class="btn btn--red" href="https://www.google.com/maps/search/?api=1&query=Pollos+El+Solar+Av.+Ca%C3%B1oto+657+Santa+Cruz+de+la+Sierra" target="_blank" rel="noopener">Cómo llegar</a>
-          <a class="btn btn--dark" href="https://polloelsolar.ola.click/products" target="_blank" rel="noopener">Pedir delivery</a>
-        </div>
-      </div>
-      <div class="visit__map reveal">
-        <iframe title="Mapa de Pollos El Solar en Av. Cañoto, Santa Cruz" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-          src="https://www.google.com/maps?q=Av.+Ca%C3%B1oto+657,+Santa+Cruz+de+la+Sierra,+Bolivia&output=embed"></iframe>
-      </div>
-    </section>
   </main>
 
   <!-- ============ FOOTER ============ -->
   <footer class="footer">
     <div class="footer__cta">
       <p class="eyebrow eyebrow--dark">¿Ya te dio hambre?</p>
-      <a class="footer__big" href="https://polloelsolar.ola.click/products" target="_blank" rel="noopener">Pedí ya <span aria-hidden="true">→</span></a>
+      <button class="footer__big" type="button" data-open-funnel><span class="footer__word">Pedí ya</span> <span class="footer__arrow" aria-hidden="true">→</span></button>
     </div>
     <div class="footer__bottom">
       <img src="/img/logo.webp" alt="Pollos El Solar" width="72" height="72" loading="lazy">
-      <p>© <span data-year>2026</span> Pollos El Solar · Sabroso hasta los huesos desde 1983</p>
+      <p>© <span data-year>2026</span> Pollos El Solar · Sabroso hasta los huesos desde 1983 · Santa Cruz de la Sierra</p>
       <a href="https://wa.me/59175777707" target="_blank" rel="noopener">Reclamos y sugerencias</a>
     </div>
   </footer>
 
-  <!-- Mobile order bar -->
+  <!-- ============ FLOATING ACTIONS ============ -->
+  <button class="fab fab--sol" type="button" data-open-chat aria-label="Chatear con Sol, la asistente de El Solar">
+    <span class="fab__avatar"><img src="/img/logo.webp" alt="" width="40" height="33"></span>
+    <span class="fab__bubble" data-sol-bubble>¿Te ayudo a elegir? 🍗</span>
+  </button>
+  <button class="fab fab--cart" type="button" data-open-funnel="cart" aria-label="Ver mi pedido" data-cart-fab>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+    <span><b data-cart-count>0</b> · Bs <b data-cart-total>0</b></span>
+  </button>
+
   <div class="orderbar" aria-label="Pedido rápido">
-    <a class="btn btn--dark" href="https://wa.me/59175777707?text=Hola%20El%20Solar%2C%20quiero%20hacer%20un%20pedido%20%F0%9F%8D%97" target="_blank" rel="noopener">WhatsApp</a>
-    <a class="btn btn--red" href="https://polloelsolar.ola.click/products" target="_blank" rel="noopener">Pedí ahora</a>
+    <button class="btn btn--ghost" type="button" data-open-chat><span class="sol-dot" aria-hidden="true"></span> Sol</button>
+    <button class="btn btn--red" type="button" data-open-funnel data-orderbar-main>Pedí ahora</button>
   </div>
 
+  <!-- ============ ORDER FUNNEL ============ -->
+  <dialog class="funnel" id="funnel" aria-labelledby="funnel-title">
+    <form class="funnel__inner" method="dialog" novalidate>
+      <header class="funnel__head">
+        <button class="icon-btn" type="button" data-funnel-back aria-label="Volver">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+        </button>
+        <div class="funnel__title">
+          <p id="funnel-title">Tu pedido</p>
+          <ol class="steps" aria-label="Pasos">
+            <li data-step-dot="mode">Entrega</li><li data-step-dot="branch">Sucursal</li><li data-step-dot="cart">Pedido</li><li data-step-dot="details">Datos</li>
+          </ol>
+        </div>
+        <button class="icon-btn" type="button" data-funnel-close aria-label="Cerrar">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </header>
+
+      <div class="funnel__body">
+        <!-- Step 1 -->
+        <section class="step" data-step="mode">
+          <h3 class="step__title">¿Cómo lo querés?</h3>
+          <div class="mode-grid">
+            <button type="button" class="mode-card" data-mode="delivery">
+              <span class="mode-card__icon">🛵</span><strong>Delivery</strong><small>Te lo lleva la sucursal más cercana</small>
+            </button>
+            <button type="button" class="mode-card" data-mode="pickup">
+              <span class="mode-card__icon">🏪</span><strong>Retiro en sucursal</strong><small>Pedí ahora, pasá a buscarlo caliente</small>
+            </button>
+          </div>
+        </section>
+
+        <!-- Step 2 -->
+        <section class="step" data-step="branch">
+          <h3 class="step__title">Elegí tu sucursal</h3>
+          <button type="button" class="geo-btn" data-funnel-geo>
+            <span class="geo-btn__pulse" aria-hidden="true"></span>
+            <span><strong>Usar mi ubicación</strong><small data-geo-msg>Te asignamos la sucursal más cercana automáticamente</small></span>
+          </button>
+          <div class="branch-pick" data-branch-pick role="radiogroup" aria-label="Sucursales"></div>
+        </section>
+
+        <!-- Step 3 -->
+        <section class="step" data-step="cart">
+          <h3 class="step__title">Tu pedido</h3>
+          <div class="cart-lines" data-cart-lines></div>
+          <div class="cart-empty" data-cart-empty>
+            <p>Todavía no sumaste nada. Los favoritos:</p>
+          </div>
+          <div class="quick-picks" data-quick-picks></div>
+          <div class="upsell" data-upsell hidden></div>
+        </section>
+
+        <!-- Step 4 -->
+        <section class="step" data-step="details">
+          <h3 class="step__title">Tus datos</h3>
+          <div class="field-row">
+            <label class="field"><span>Nombre</span><input name="name" autocomplete="name" required maxlength="60" placeholder="¿A nombre de quién?"></label>
+            <label class="field"><span>Celular</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required maxlength="20" placeholder="7XX XXXXX"></label>
+          </div>
+          <div data-delivery-only>
+            <label class="field"><span>Dirección y referencia</span><textarea name="address" rows="2" maxlength="220" placeholder="Barrio, calle, número, color de casa…"></textarea></label>
+            <p class="field-hint" data-geo-hint>Si compartís tu ubicación, el delivery llega directo al pin.</p>
+          </div>
+          <fieldset class="pay">
+            <legend>Pago</legend>
+            <label><input type="radio" name="payment" value="Efectivo" checked><span>💵 Efectivo</span></label>
+            <label><input type="radio" name="payment" value="QR"><span>📱 QR</span></label>
+          </fieldset>
+          <label class="field" data-change-field><span>¿Con cuánto pagás? (opcional)</span><input name="change" inputmode="numeric" maxlength="6" placeholder="Ej: 100"></label>
+          <label class="field"><span>Notas (opcional)</span><input name="notes" maxlength="300" placeholder="Sin plátano, salsa extra…"></label>
+          <p class="form-error" data-form-error role="alert"></p>
+        </section>
+
+        <!-- Done -->
+        <section class="step step--done" data-step="done">
+          <div class="done-check" aria-hidden="true"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24"/><path d="M15 27l7 7 15-16"/></svg></div>
+          <h3 class="step__title">¡Pedido <span data-done-code>listo</span>!</h3>
+          <p class="done-text">Abrimos WhatsApp con tu pedido para <b data-done-branch>la sucursal</b>. Solo tocá <b>Enviar</b> y listo.</p>
+          <a class="btn btn--wa btn--lg" data-done-wa href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="wa"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+            Abrir WhatsApp
+          </a>
+          <button class="link-btn" type="button" data-funnel-close>Volver a la web</button>
+        </section>
+      </div>
+
+      <footer class="funnel__foot">
+        <div class="funnel__sum"><small data-foot-label>Total</small><strong>Bs <span data-cart-total>0</span></strong></div>
+        <button class="btn btn--red btn--lg" type="button" data-funnel-next>Continuar</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- ============ AI RECEPTIONIST ============ -->
+  <aside class="chat" id="chat" aria-label="Sol, asistente virtual" aria-hidden="true">
+    <header class="chat__head">
+      <span class="chat__avatar"><img src="/img/logo.webp" alt="" width="40" height="33"></span>
+      <div><strong>Sol</strong><small><i class="chat__online"></i> Asistente de El Solar · responde al instante</small></div>
+      <button class="icon-btn" type="button" data-chat-close aria-label="Cerrar chat">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </header>
+    <div class="chat__log" data-chat-log aria-live="polite"></div>
+    <div class="chat__chips" data-chat-chips>
+      <button type="button">¿Qué me recomendás para 4 personas?</button>
+      <button type="button">¿Cuál es la sucursal más cerca del Plan 3000?</button>
+      <button type="button">¿Hasta qué hora atienden?</button>
+      <button type="button">Algo rico por menos de Bs 30</button>
+    </div>
+    <form class="chat__form" data-chat-form>
+      <input name="q" autocomplete="off" maxlength="500" placeholder="Escribile a Sol…" aria-label="Mensaje para Sol">
+      <button type="submit" aria-label="Enviar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button>
+    </form>
+  </aside>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" defer crossorigin></script>
   <script src="/app.js" defer></script>
 </body>
 </html>

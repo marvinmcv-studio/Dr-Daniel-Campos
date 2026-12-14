@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Panel · Pollos El Solar</title>
+  <link rel="icon" href="/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --y:#FFC400; --o:#F7941D; --r:#E3121B; --ink:#1C0B06; --cream:#FFF6E2; --paper:#FFFAF0; --mut:#7a5a48; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 15px/1.5 Poppins, system-ui, sans-serif; background: var(--paper); color: var(--ink); }
+    h1, h2 { font-family: Anton, Impact, sans-serif; font-weight: 400; letter-spacing: .01em; margin: 0; text-transform: uppercase; }
+    .top { position: sticky; top: 0; z-index: 5; display: flex; gap: 16px; align-items: center; padding: 14px clamp(16px, 4vw, 40px); background: var(--ink); color: var(--cream); }
+    .top img { width: 42px; height: 42px; object-fit: contain; }
+    .top h1 { font-size: 22px; flex: 1; }
+    .top h1 span { color: var(--y); }
+    select, button { font: inherit; border: 2px solid var(--ink); border-radius: 999px; padding: 8px 16px; background: var(--cream); color: var(--ink); cursor: pointer; font-weight: 600; }
+    .top select, .top button { border-color: var(--cream); }
+    .top button.ghost { background: transparent; color: var(--cream); }
+    main { padding: clamp(16px, 4vw, 40px); max-width: 1280px; margin: 0 auto; display: grid; gap: 22px; }
+    .kpis { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+    .card { background: #fff; border: 3px solid var(--ink); border-radius: 22px; padding: 18px 20px; box-shadow: 0 6px 0 var(--ink); }
+    .kpi small { display: block; font-weight: 600; color: var(--mut); text-transform: uppercase; font-size: 12px; letter-spacing: .06em; }
+    .kpi strong { font-family: Anton, sans-serif; font-weight: 400; font-size: clamp(28px, 3vw, 40px); line-height: 1.1; }
+    .kpi em { display: block; font-style: normal; font-size: 12.5px; color: var(--mut); }
+    .kpi--save { background: var(--y); }
+    .kpi--save small, .kpi--save em { color: var(--ink); }
+    .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+    .card h2 { font-size: 20px; margin-bottom: 14px; }
+    .bars { display: grid; gap: 9px; }
+    .bar { display: grid; grid-template-columns: 150px 1fr 90px; gap: 10px; align-items: center; font-size: 13.5px; }
+    .bar span:first-child { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-weight: 600; }
+    .bar i { display: block; height: 14px; border-radius: 99px; background: linear-gradient(90deg, var(--o), var(--r)); min-width: 3px; }
+    .bar b { text-align: right; font-variant-numeric: tabular-nums; }
+    .cols { display: flex; align-items: flex-end; gap: 4px; height: 160px; padding-top: 10px; }
+    .cols div { flex: 1; background: var(--o); border-radius: 6px 6px 0 0; min-height: 2px; position: relative; }
+    .cols div:hover { background: var(--r); }
+    .cols div[data-tip]:hover::after { content: attr(data-tip); position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%); background: var(--ink); color: #fff; font-size: 12px; padding: 3px 8px; border-radius: 8px; white-space: nowrap; margin-bottom: 4px; }
+    .axis { display: flex; justify-content: space-between; font-size: 11.5px; color: var(--mut); margin-top: 6px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    th, td { text-align: left; padding: 9px 8px; border-bottom: 1px solid #eadfcf; vertical-align: top; }
+    th { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--mut); }
+    td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .pill { display: inline-block; padding: 2px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; background: var(--cream); border: 1.5px solid var(--ink); }
+    .pill--chat { background: var(--y); }
+    .scroll { overflow-x: auto; }
+    .qs { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; max-height: 420px; overflow: auto; }
+    .qs li { background: var(--cream); border-radius: 14px; padding: 9px 13px; font-size: 14px; }
+    .qs time { display: block; font-size: 11.5px; color: var(--mut); }
+    .empty { color: var(--mut); font-size: 14px; }
+    .note { font-size: 12.5px; color: var(--mut); margin: 10px 0 0; }
+    .login { min-height: 100vh; display: grid; place-items: center; background: var(--y); padding: 20px; }
+    .login form { width: min(380px, 100%); display: grid; gap: 12px; text-align: center; }
+    .login img { width: 90px; margin: 0 auto; }
+    .login input { font: inherit; padding: 12px 16px; border: 3px solid var(--ink); border-radius: 14px; }
+    .login button { background: var(--ink); color: var(--y); padding: 12px; }
+    .login p { margin: 0; min-height: 1.5em; color: var(--r); font-weight: 600; }
+    [hidden] { display: none !important; }
+    @media (max-width: 1000px) { .kpis { grid-template-columns: repeat(2, 1fr); } .grid2 { grid-template-columns: 1fr; } }
+    @media (max-width: 560px) { .bar { grid-template-columns: 100px 1fr 70px; } .top h1 { font-size: 17px; } }
+  </style>
+</head>
+<body>
+  <section class="login" data-login>
+    <form class="card" data-login-form>
+      <img src="/img/logo.webp" alt="El Solar">
+      <h1>Panel del dueño</h1>
+      <input type="password" name="key" placeholder="Clave de acceso" autocomplete="current-password" required>
+      <button type="submit">Entrar</button>
+      <p data-login-error></p>
+    </form>
+  </section>
+
+  <div data-app hidden>
+    <header class="top">
+      <img src="/img/logo.webp" alt="">
+      <h1>Panel <span>El Solar</span></h1>
+      <select data-days aria-label="Período">
+        <option value="1">Hoy</option>
+        <option value="7">7 días</option>
+        <option value="30" selected>30 días</option>
+        <option value="90">90 días</option>
+        <option value="365">1 año</option>
+      </select>
+      <button type="button" data-csv>Exportar CSV</button>
+      <button type="button" class="ghost" data-logout>Salir</button>
+    </header>
+    <main>
+      <section class="kpis" data-kpis></section>
+      <div class="grid2">
+        <section class="card"><h2>Embudo de pedidos</h2><div class="bars" data-funnel></div><p class="note">Visitantes únicos en cada paso. Así ves dónde se cae la gente antes de pedir.</p></section>
+        <section class="card"><h2>Ventas por sucursal</h2><div class="bars" data-branches></div></section>
+      </div>
+      <div class="grid2">
+        <section class="card"><h2>Ventas por día</h2><div class="cols" data-days-chart></div><div class="axis" data-days-axis></div></section>
+        <section class="card"><h2>Pedidos por hora</h2><div class="cols" data-hours></div><div class="axis"><span>0h</span><span>6h</span><span>12h</span><span>18h</span><span>23h</span></div><p class="note">Hora de Bolivia. Útil para planificar personal y freidoras.</p></section>
+      </div>
+      <div class="grid2">
+        <section class="card"><h2>Lo más pedido</h2><div class="bars" data-items></div></section>
+        <section class="card"><h2>Qué pregunta la gente a Sol</h2><ul class="qs" data-questions></ul><p class="note">Ideas para el menú, promos y respuestas frecuentes.</p></section>
+      </div>
+      <section class="card"><h2>Últimos pedidos</h2><div class="scroll"><table><thead><tr><th>Código</th><th>Fecha</th><th>Sucursal</th><th>Cliente</th><th>Detalle</th><th>Pago</th><th class="num">Total</th></tr></thead><tbody data-recent></tbody></table></div></section>
+    </main>
+  </div>
+  <script src="/panel.js" defer></script>
+</body>
+</html>
