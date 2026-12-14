@@ -1,0 +1,13 @@
+{
+  "name": "pollos-el-solar",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Pollos El Solar: sabroso hasta los huesos desde 1983",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}
